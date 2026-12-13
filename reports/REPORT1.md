@@ -57,8 +57,7 @@ int sys_getppid(struct trapframe *tf) {
 این تابع با استفاده از `myproc()` به پردازه جاری دسترسی پیدا می‌کند و مقدار `parent_pid` آن را برمی‌گرداند. در صورت نبود پردازه جاری، مقدار `-1` بازگردانده می‌شود.
 
 از آنجا که فیلد `parent_pid` از قبل در ساختار `struct proc` وجود داشت و هنگام ایجاد پردازه مقداردهی می‌شد، نیازی به تعریف فیلد جدید نبود.
-
-![تغییرات syscall.h و syscall.c و sysproc.c](screenshots/project1/part3.png)
+![تغییرات syscall.h و syscall.c و sysproc.c](https://raw.githubusercontent.com/negarkazemi/H4X/main/screenshots/project1/part3.png)
 
 
 ### ۳.۴. پیاده‌سازی wrapper سمت کاربر
@@ -94,7 +93,7 @@ int getppid(void) {
 
 بنابراین اجرای دستور `getppid` در Shell باعث فراخوانی wrapper و چاپ مقدار بازگشتی آن می‌شود.
 
-![دستور getppid و خط help در sh.c](screenshots/project1/part3.5.png)
+![دستور getppid و خط help در sh.c](https://raw.githubusercontent.com/negarkazemi/H4X/main/screenshots/project1/part3.5.png)
 
 
 ## ۴. مسیر اجرای فراخوانی سیستمی
@@ -185,7 +184,7 @@ PID  STATE      NAME       PPID
 
 با توجه به خروجی، پردازه Shell دارای PID برابر ۲ و PPID برابر ۱ است. مقدار بازگردانده‌شده توسط `getppid` نیز برابر ۱ بود؛ بنابراین با مقدار نمایش‌داده‌شده در ستون PPID مطابقت دارد.
 
-![خروجی شل اصلی](screenshots/project1/part5.2.png)
+![خروجی شل اصلی](https://raw.githubusercontent.com/negarkazemi/H4X/main/screenshots/project1/part5.2.png)
 
 
 ### ۵.۳. آزمایش Shell تودرتو
@@ -253,7 +252,7 @@ H4X[3]:/$ uptime
 
 این دستورات بدون مشکل اجرا شدند.
 
-![اجرای شل‌های تودرتو و دستورهای قبلی](screenshots/project1/part5.3.png)
+![اجرای شل‌های تودرتو و دستورهای قبلی](https://raw.githubusercontent.com/negarkazemi/H4X/main/screenshots/project1/part5.3.png)
 
 ### ۵.۶. اجرای تست‌های خودکار
 
@@ -284,7 +283,7 @@ make qemu-smoke
 
 هر دو تست با موفقیت به پایان رسیدند.
 
-![نتیجه‌ی تست‌های خودکار](screenshots/project1/part5.6.png)
+![نتیجه‌ی تست‌های خودکار](https://raw.githubusercontent.com/negarkazemi/H4X/main/screenshots/project1/part5.6.png)
 
 ## ۶. تحلیل نتایج
 
