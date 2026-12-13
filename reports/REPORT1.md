@@ -12,12 +12,13 @@
 
 ## ۲. فایل‌های تغییریافته
 
-- **`فایل kernel/syscall.h`**: تعریف شماره `SYS_getppid` با مقدار ۲۴ و افزایش `NSYSCALL` به ۲۵.
-- **`فایل kernel/syscall.c`**: افزودن prototype تابع `sys_getppid` و ثبت آن در جدول `handlers`.
-- **`فایل kernel/sysproc.c`**: پیاده‌سازی تابع `sys_getppid` برای خواندن PID والد پردازه جاری.
-- **`فایل user/user.h`**: افزودن اعلان تابع `getppid`.
-- **`فایل user/ulib.c`**: افزودن wrapper سمت کاربر برای فراخوانی system call.
-- **`فایل user/sh.c`**: افزودن دستور `getppid` به Shell و معرفی آن در خروجی دستور `help`.
+- **فایل [`kernel/syscall.h`](https://github.com/negarkazemi/H4X/blob/main/kernel/syscall.h)**: تعریف شماره `SYS_getppid` با مقدار ۲۴ و افزایش `NSYSCALL` به ۲۵.
+- **فایل [`kernel/syscall.c`](https://github.com/negarkazemi/H4X/blob/main/kernel/syscall.c)**: افزودن prototype تابع `sys_getppid` و ثبت آن در جدول `handlers`.
+- **فایل [`kernel/sysproc.c`](https://github.com/negarkazemi/H4X/blob/main/kernel/sysproc.c)**: پیاده‌سازی تابع `sys_getppid` برای خواندن PID والد پردازه جاری.
+- **فایل [`user/user.h`](https://github.com/negarkazemi/H4X/blob/main/user/user.h)**: افزودن اعلان تابع `getppid`.
+- **فایل [`user/ulib.c`](https://github.com/negarkazemi/H4X/blob/main/user/ulib.c)**: افزودن wrapper سمت کاربر برای فراخوانی system call.
+- **فایل [`user/sh.c`](https://github.com/negarkazemi/H4X/blob/main/user/sh.c)**: افزودن دستور `getppid` به Shell و معرفی آن در خروجی دستور `help`.
+
 
 ## ۳. جزئیات پیاده‌سازی
 
